@@ -30,5 +30,6 @@ pip install -r Backend/requirements.txt
 Configure your local database credentials in Backend/.env.
 Set up the required MySQL database and tables.
 Run the Flask application from the Backend folder.
-Purpose
+
+Purpose:-
 To provide a collaborative platform that supports academic research activities and interaction between students and fac
